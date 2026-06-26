@@ -101,16 +101,23 @@ Menu navigasi atas meliputi:
 | Web Integration| `webbrowser` (URL Redirect) |
 | Platform | Windows |
 
-## 👤 Author
+## 👤 Author & Kontak
 
-**Yogi Ario**
-WhatsApp: +62 813-5811-3087
-🌐 [Website Yogi Ario](https://userutgc.github.io/yogiariohomeconnection/)
+**Yogi Ario Pratama**
+
+Jika Anda memiliki pertanyaan seputar kode ini atau ingin berdiskusi, silakan hubungi saya melalui WhatsApp:
+📱 **[Chat via WhatsApp (wa.me/6281358113087)](https://wa.me/6281358113087)**
 
 ---
 
+### 💖 Donasi
+Dukungan Anda sangat berarti agar saya dapat terus semangat belajar dan mengembangkan proyek-proyek open-source lainnya. Jika berkenan memberikan donasi/apresiasi, Anda dapat menyalurkannya melalui:
+
+💳 **Bank Seabank**
+- No Rekening: **901497113744**
+- Atas Nama: **Yogi Ario Pratama**
+
 <div align="center">
-
-*Proyek Mata Kuliah — Semester 1 — Teknik Informatika UNP*
-
+  <br>
+  <em>Terima kasih atas kunjungannya. Proyek Mata Kuliah — Semester 1 — Teknik Informatika UNP</em>
 </div>
